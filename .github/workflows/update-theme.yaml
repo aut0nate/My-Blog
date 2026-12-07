@@ -16,14 +16,20 @@ jobs:
       # Give the default GITHUB_TOKEN write permission to commit and push the
       # added or changed files to the repository.
       contents: write
-    
+
     steps:
       - uses: actions/checkout@v4
+
+      - name: Setup Go
+        uses: actions/setup-go@v6
+        with:
+          go-version: stable
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: "latest"
+          # Keep in sync across both workflows; Chirpy still uses Site.Data, removed in 0.171.
+          hugo-version: "0.170.1"
           extended: true
 
       - name: Update theme
@@ -32,7 +38,25 @@ jobs:
       - name: Tidy go.mod, go.sum
         run: hugo mod tidy
 
+      - name: Detect theme changes
+        id: theme
+        run: |
+          if git diff --quiet -- go.mod go.sum; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Setup Dart Sass
+        if: steps.theme.outputs.changed == 'true'
+        run: sudo snap install dart-sass
+
+      - name: Validate theme changes
+        if: steps.theme.outputs.changed == 'true'
+        run: hugo --minify --gc --destination "$RUNNER_TEMP/blog-theme-check"
+
       - name: Commit changes
+        if: steps.theme.outputs.changed == 'true'
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "CI: Update theme"

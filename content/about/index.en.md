@@ -9,16 +9,12 @@ menu:
     pre: fa-info-circle
 ---
 
-👋🏻 Hi, I’m Nathan, a UK-based technical professional working in DevOps environments, supporting development and operations teams with a practical, systems-focused approach.
+I’m Nathan, a UK-based DevOps Engineer with a natural curiosity about technology and how things work. I enjoy learning through hands-on experience, exploring new ideas and finding practical solutions to problems.
 
-My work focuses on how systems are built, configured, and run in practice, with an emphasis on reliability, simplicity, and maintainability. I am particularly comfortable working in Linux environments and prefer operating at the command line to configure systems, troubleshoot issues, and build reusable workflows.
+Since moving into IT in 2016, initially through web hosting support and systems administration, I have been exposed to a wide range of technologies that have shaped my career and interests. My experience spans Windows, Linux, macOS, cloud infrastructure and containerisation, with a particular fondness for working at the command line.
 
-My cloud experience is centred on Microsoft Azure, where I have managed and supported infrastructure, identity management, and application environments. I also work with Docker and Kubernetes to package, deploy, and operate containerised applications.
+In my current role as a DevOps Engineer, I work primarily with Microsoft Azure, deploying and managing cloud infrastructure and application environments, with experience in Docker, Kubernetes, observability and cloud cost reporting.
 
-I have a strong interest in AI, particularly how large language models work and how they can be applied in real-world workflows. I keep up to date with developments in the field and explore how these technologies can support practical problem-solving, productivity, and learning.
+Artificial intelligence has become a particular interest of mine. In my spare time, I enjoy experimenting with different AI tools, including Codex and Claude Code, exploring how large language models work and how AI can be used as a thought partner for learning, problem-solving and building practical solutions. I value responsible experimentation, using controlled environments, limiting access and verifying outputs.
 
-I actively use agentic AI tools to learn new skills, develop as a DevOps engineer, and turn ideas into practical applications for both personal and professional use. For me, their value goes beyond generating answers. I see AI as a thought partner rather than a replacement for human thought. I use it to plan, experiment, troubleshoot, and build a deeper understanding of the concepts I am working with. I enjoy learning, and AI makes that process more focused and efficient.
-
-I place strong emphasis on documentation and knowledge management, creating clear, structured resources that are practical, reusable, and useful to others.
-
-Outside of technology, I have a strong interest in football, photography, history, and travel.
+Outside of technology, I enjoy football, photography, history and travel.
